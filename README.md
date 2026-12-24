@@ -1,0 +1,2 @@
+# .github
+Ethereal Fortnite Cheat — Fortnite cheat built around aimbot and ESP — no key, no subscription. Full build with every module unlocked, EAC + BattlEye bypassed, updated 24.12.2026 for Windows 10/11.
